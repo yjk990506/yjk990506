@@ -22,4 +22,4 @@ Python · JAX / JaxMARL · PyTorch · Hugging Face (Transformers, TRL, PEFT)
 
 ### Links
 
-[LinkedIn](https://www.linkedin.com/in/kim-yongjin) · [Hugging Face](https://huggingface.co/yongjin-KIM) · [YouTube](https://www.youtube.com/@BotcampAI)
+[LinkedIn](https://www.linkedin.com/in/kim-yongjin) · [Google Scholar](https://scholar.google.com/citations?user=yKomg-4AAAAJ) · [Hugging Face](https://huggingface.co/yongjin-KIM) · [YouTube](https://www.youtube.com/@BotcampAI)
